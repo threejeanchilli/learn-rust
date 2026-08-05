@@ -4,7 +4,7 @@ use std::io;
 
 fn main() {
     println!("Guess, the number!");
-    let secret_number = rand::thread_rng().gen_range(1..=100);
+    let secret_number = rand::thread_rng().gen_range(1..=1000);
     println!("please input.");
     loop {
         // vars are immutable by default. so mutability needs to be explicit
